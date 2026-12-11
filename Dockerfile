@@ -6,7 +6,7 @@ WORKDIR $WORKDIR
 
 RUN apt-get update \
  && apt-get install --no-install-recommends --no-install-suggests -y apt-utils \
- && apt-get install --no-install-recommends --no-install-suggests -y gcc bzip2 git curl nginx libpq-dev gettext \
+ && apt-get install --no-install-recommends --no-install-suggests -y gcc bzip2 git curl libpq-dev gettext \
     libgdal-dev python3-cffi python3-gdal vim
 
 RUN pip install -U pip==21.3.1 setuptools
